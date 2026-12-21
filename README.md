@@ -31,6 +31,7 @@
 - **Silver BMW cinematic ad (approved)** — unofficial Concept film for a silver BMW M4: 15 cinematic scenes, speed, drifts and smooth cornering, 2 minutes, no music. Concept piece: [watch](https://drive.google.com/file/d/126ubvdSYfcpaRZJv1G90PAPU4lgp_YXr/view?usp=drivesdk)
 - **Green BMW cinematic ad, scenes 1–20 (approved)** — unofficial Concept film for a green BMW M4: cinematic scenes 1–20, dream, garage, city, tunnel and mountain, 151s, no music. Concept piece: [watch](https://drive.google.com/file/d/15LNo1-Ovcb0l-0tqddY9wXSnTSKh8JFR/view?usp=drivesdk)
 - **Healthcare AI prompts sample pack (approved)** — 10 patient-focused, SEO-aware AI prompts with medical safety guardrails and clinician-review lists. Concept piece: [open the pack](https://ahmedmaghrabyelgendy.github.io/portfolio/works/healthcare-prompts/)
+- **«دار الرجل» menswear store (approved)** — Arabic RTL e-commerce store, 7 departments and 24 products, a page per department with working cart. Concept piece: [open the store](https://ahmedmaghrabyelgendy.github.io/portfolio/works/mens-fashion-store/)
 - **منصة أحمد الإبداعية** — full portfolio, videos play in-site.
 - **Salla store sample «مخزن النخيل» (approved)** — Arabic RTL dates/coffee/honey store: 5 departments each with its own page, 12 products, live search/filter/sort, quick view and interactive cart. Concept piece: [open the store](https://ahmedmaghrabyelgendy.github.io/portfolio/works/salla-store/)
 - **Websites & stores** — Arabic RTL stores with a page per department; business systems with depth.
