@@ -21,6 +21,7 @@
 
 - **E-commerce motion sample (approved)** — vertical store motion with Egyptian Arabic voice and connected match-move transitions, 20s. Concept piece: [watch](https://drive.google.com/file/d/1P4uRR2XojCVkaNoDRKpOP40z2wWpliez/view?usp=drivesdk)
 - **Online course motion sample (approved)** — vertical course motion with Egyptian Arabic voice and connected match-move transitions, 22s. Concept piece: [watch](https://drive.google.com/file/d/1bIqWKLNv9HqXltAEJpoCSTTRUYsZUvtk/view?usp=drivesdk)
+- **Real estate motion sample (approved)** — vertical real-estate motion with Egyptian Arabic voice and a smooth, shake-free glide transition, 22s. Concept piece: [watch](https://drive.google.com/file/d/1LDnswEWBab4_a2L3Hh7i-aTHmEbPUQY8/view?usp=drivesdk)
 - **Canva motion sample (approved)** — vertical motion graphics with Egyptian Arabic voice, calm movement, smooth transitions. Concept piece: [watch](https://drive.google.com/file/d/1pSVS93dSoy1aBTUJzC5KrAUBpbmYj3zq/view?usp=drivesdk)
 - **Motion explainers in Egyptian Arabic** — AC, solar, water, battery, fiber:
   [AC](https://drive.google.com/file/d/16x_yyTVkRHl34X_T7asIbqo8vmY7Zf7e/view?usp=drivesdk) ·
