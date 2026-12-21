@@ -39,7 +39,7 @@
 - **Ease it medical store logo (approved)** — brand identity for an online medical store: flowing E ribbon forming a leaf and medical cross, navy/teal gradient with an orange accent. Concept piece: [view the logo](https://ahmedmaghrabyelgendy.github.io/portfolio/works/ease-it-logo/)
 - **Domain recovery & hosting security sample (approved)** — interactive Arabic checklist page for domain recovery and hosting hardening: diagnosis, official registrar recovery, 2FA, DNS, SSL and permissions, no real data. Concept piece: [open the sample](https://ahmedmaghrabyelgendy.github.io/portfolio/works/domain-recovery/)
 
-- **Programming & business systems (approved)** — Arabic RTL full systems: e-learning platform (courses, payments, progress, quizzes, PDF certificates), inventory & purchase orders, multi-tenant school portal, clinic appointments, retail POS, restaurant ordering, and home-services marketplace with escrow milestones. Concept pieces: [see them in the portfolio](https://ahmedmaghrabyelgendy.github.io/portfolio/)
+- **Programming & business systems (approved)** — 11 Arabic RTL Concept systems, each reviewed and approved one by one: retail POS cashier, warehouse inventory & stocktaking, restaurant ordering with a photo for every menu item, online courses platform with quizzes and certificates, multi-school portal, clinic appointment booking, home-services marketplace with escrow payment released only after completion is confirmed, food delivery with live order tracking, HR attendance, Arabic news site (clearly labelled demo content), and invoice OCR (Arabic/English) with CSV/JSON export. Description cards in the portfolio: [see them in the portfolio](https://ahmedmaghrabyelgendy.github.io/portfolio/)
 
 ## How I work
 
