@@ -29,8 +29,8 @@
 - **UI motion sample (approved)** — 8s UI micro-interactions motion. Concept piece: [watch](https://drive.google.com/file/d/1qTE8bZyLvxuD4pbLZTtooLSClYeOLo1F/view?usp=drivesdk)
 - **Reels editing sample (approved)** — vertical Reels montage 1080×1920, 24s, delivery quality. Concept piece: [watch](https://drive.google.com/file/d/1lUQCZfJCdHHgVymT1nirLcBL3RGULdze/view?usp=drivesdk)
 - **Silver BMW cinematic ad (approved)** — unofficial Concept film for a silver BMW M4: 15 cinematic scenes, speed, drifts and smooth cornering, 2 minutes, no music. Concept piece: [watch](https://drive.google.com/file/d/126ubvdSYfcpaRZJv1G90PAPU4lgp_YXr/view?usp=drivesdk)
-- **«دار الرجل» menswear store (approved)** — Arabic RTL e-commerce store, 7 departments and 24 products, a page per department with working cart. Concept piece: [open the store](https://ahmedmaghrabyelgendy.github.io/portfolio/works/mens-fashion-store/)
 - **منصة أحمد الإبداعية** — full portfolio, videos play in-site.
+- **Salla store sample «مخزن النخيل» (approved)** — Arabic RTL dates/coffee/honey store: 5 departments each with its own page, 12 products, live search/filter/sort, quick view and interactive cart. Concept piece: [open the store](https://ahmedmaghrabyelgendy.github.io/portfolio/works/salla-store/)
 - **Websites & stores** — Arabic RTL stores with a page per department; business systems with depth.
 
 ## How I work
