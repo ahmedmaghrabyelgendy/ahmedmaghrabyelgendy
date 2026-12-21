@@ -34,6 +34,7 @@
 - **«دار الرجل» menswear store (approved)** — Arabic RTL e-commerce store, 7 departments and 24 products, a page per department with working cart. Concept piece: [open the store](https://ahmedmaghrabyelgendy.github.io/portfolio/works/mens-fashion-store/)
 - **منصة أحمد الإبداعية** — full portfolio, videos play in-site.
 - **Salla store sample «مخزن النخيل» (approved)** — Arabic RTL dates/coffee/honey store: 5 departments each with its own page, 12 products, live search/filter/sort, quick view and interactive cart. Concept piece: [open the store](https://ahmedmaghrabyelgendy.github.io/portfolio/works/salla-store/)
+- **Maison Véra Shopify boutique store (approved)** — luxury boutique Concept store in Shopify style: 4 departments, 24 products, product pages, search and working cart. Concept piece: [open the store](https://ahmedmaghrabyelgendy.github.io/portfolio/works/shopify-boutique/)
 - **Websites & stores** — Arabic RTL stores with a page per department; business systems with depth.
 - **Ease it medical store logo (approved)** — brand identity for an online medical store: flowing E ribbon forming a leaf and medical cross, navy/teal gradient with an orange accent. Concept piece: [view the logo](https://ahmedmaghrabyelgendy.github.io/portfolio/works/ease-it-logo/)
 
