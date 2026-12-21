@@ -26,6 +26,7 @@
 - **Restaurant motion sample (approved)** — vertical restaurant motion with Egyptian Arabic voice and lively diagonal-wipe transitions, 20s. Concept piece: [watch](https://drive.google.com/file/d/1uC14TMOtZG5_oqvLTHXNZUdmskRnFz4A/view?usp=drivesdk)
 - **Canva motion sample (approved)** — vertical motion graphics with Egyptian Arabic voice, timeline playhead-scrub transitions. Concept piece: [watch](https://drive.google.com/file/d/1pSVS93dSoy1aBTUJzC5KrAUBpbmYj3zq/view?usp=drivesdk)
 - **Vox explainer — limited premium service (approved)** — “How air conditioning really cools”, 57s Egyptian Arabic voice with moving Flow clips: installation, copper pipes, balconies, family enjoying the AC. Concept piece: [watch](https://drive.google.com/file/d/10pbUl3ca2kLs0n32xE09GjgP78-grf2Y/view?usp=drivesdk)
+- **Reels editing sample (approved)** — vertical Reels montage 1080×1920, 24s, delivery quality. Concept piece: [watch](https://drive.google.com/file/d/1lUQCZfJCdHHgVymT1nirLcBL3RGULdze/view?usp=drivesdk)
 - **منصة أحمد الإبداعية** — full portfolio, videos play in-site.
 - **Websites & stores** — Arabic RTL stores with a page per department; business systems with depth.
 
