@@ -37,6 +37,7 @@
 - **Maison Véra Shopify boutique store (approved)** — luxury boutique Concept store in Shopify style: 4 departments, 24 products, product pages, search and working cart. Concept piece: [open the store](https://ahmedmaghrabyelgendy.github.io/portfolio/works/shopify-boutique/)
 - **Websites & stores** — Arabic RTL stores with a page per department; business systems with depth.
 - **Ease it medical store logo (approved)** — brand identity for an online medical store: flowing E ribbon forming a leaf and medical cross, navy/teal gradient with an orange accent. Concept piece: [view the logo](https://ahmedmaghrabyelgendy.github.io/portfolio/works/ease-it-logo/)
+- **Domain recovery & hosting security sample (approved)** — interactive Arabic checklist page for domain recovery and hosting hardening: diagnosis, official registrar recovery, 2FA, DNS, SSL and permissions, no real data. Concept piece: [open the sample](https://ahmedmaghrabyelgendy.github.io/portfolio/works/domain-recovery/)
 
 ## How I work
 
