@@ -31,11 +31,31 @@ def card(theme, w, h, body):
             f'<circle cx="{w-46}" cy="46" r="5" fill="{t["teal"]}"/>'
             + body(t) + "</svg>")
 
+def photo_data_uri():
+    """Ahmed's LinkedIn photo, embedded as text (assets/profile-photo.b64)
+    so the card survives text-only pushes and nightly regeneration."""
+    path = os.path.join(ROOT, "profile-photo.b64")
+    if not os.path.exists(path):
+        return ""
+    b64 = "".join(open(path).read().split())
+    return f"data:image/jpeg;base64,{b64}"
+
 def hero(t):
-    return (f'<text x="48" y="86" font-size="42" font-weight="700" fill="{t["ink"]}">Ahmed Maghraby</text>'
-            f'<text x="48" y="124" font-size="20" fill="{t["teal"]}">Motion Graphics · Video Editor · Builder</text>'
-            f'<text x="48" y="162" font-size="16" fill="{t["muted"]}">Calm motion, honest samples, delivery quality. Faiyum, Egypt.</text>'
-            f'<rect x="48" y="186" width="120" height="6" rx="3" fill="{t["amber"]}"/>')
+    uri = photo_data_uri()
+    photo = ""
+    if uri:
+        photo = (f'<defs><clipPath id="avatarClip">'
+                 f'<circle cx="118" cy="115" r="70"/></clipPath></defs>'
+                 f'<image href="{uri}" x="48" y="45" width="140" height="140" '
+                 f'preserveAspectRatio="xMidYMid slice" clip-path="url(#avatarClip)"/>'
+                 f'<circle cx="118" cy="115" r="70" fill="none" '
+                 f'stroke="{t["amber"]}" stroke-width="4"/>')
+    x = 222 if uri else 48
+    return (photo
+            + f'<text x="{x}" y="86" font-size="42" font-weight="700" fill="{t["ink"]}">Ahmed Maghraby</text>'
+            f'<text x="{x}" y="124" font-size="20" fill="{t["teal"]}">Motion Graphics · Video Editor · Builder</text>'
+            f'<text x="{x}" y="162" font-size="16" fill="{t["muted"]}">Calm motion, honest samples, delivery quality. Faiyum, Egypt.</text>'
+            f'<rect x="{x}" y="186" width="120" height="6" rx="3" fill="{t["amber"]}"/>')
 
 def specs(t):
     out = [f'<text x="48" y="58" font-size="24" font-weight="700" fill="{t["ink"]}">Specialties, ranked</text>']
