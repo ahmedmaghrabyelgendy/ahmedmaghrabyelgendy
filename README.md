@@ -25,12 +25,7 @@
 - **«Apartment 13» story motion sample (approved)** — 60s vertical story motion with Egyptian Arabic voice: a delivery to apartment 13 in a 12-floor building, surprise ending. Concept piece: [watch](https://drive.google.com/file/d/1iaSD5Ap9g2Fi3wXfWrnfvBXFZwUd_mj5/view?usp=drivesdk)
 - **Restaurant motion sample (approved)** — vertical restaurant motion with Egyptian Arabic voice and lively diagonal-wipe transitions, 20s. Concept piece: [watch](https://drive.google.com/file/d/1uC14TMOtZG5_oqvLTHXNZUdmskRnFz4A/view?usp=drivesdk)
 - **Canva motion sample (approved)** — vertical motion graphics with Egyptian Arabic voice, timeline playhead-scrub transitions. Concept piece: [watch](https://drive.google.com/file/d/1pSVS93dSoy1aBTUJzC5KrAUBpbmYj3zq/view?usp=drivesdk)
-- **Motion explainers in Egyptian Arabic** — AC, solar, water, battery, fiber:
-  [AC](https://drive.google.com/file/d/16x_yyTVkRHl34X_T7asIbqo8vmY7Zf7e/view?usp=drivesdk) ·
-  [Solar](https://drive.google.com/file/d/1Vzu_pw_4A9xvPpR4py9tjmke5Q3ONpgn/view?usp=drivesdk) ·
-  [Water](https://drive.google.com/file/d/1YIOYexg14shyug-8_gncGHHpFMUsEBa3/view?usp=drivesdk) ·
-  [Battery](https://drive.google.com/file/d/1xhCt-5Mk4hO6GisHHouKv9aNi5Mjwqgp/view?usp=drivesdk) ·
-  [Fiber](https://drive.google.com/file/d/10t2BaV7HTd3Y1tqknMew3mo0EbkqSFyh/view?usp=drivesdk)
+- **Vox explainer — limited premium service (approved)** — “How air conditioning really cools”, 57s Egyptian Arabic voice with moving Flow clips: installation, copper pipes, balconies, family enjoying the AC. Concept piece: [watch](https://drive.google.com/file/d/10pbUl3ca2kLs0n32xE09GjgP78-grf2Y/view?usp=drivesdk)
 - **منصة أحمد الإبداعية** — full portfolio, videos play in-site.
 - **Websites & stores** — Arabic RTL stores with a page per department; business systems with depth.
 
