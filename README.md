@@ -19,7 +19,8 @@
 
 ## Selected final works
 
-- **Canva motion sample (approved)** — vertical motion graphics, calm movement, smooth fades. Concept piece.
+- **E-commerce motion sample (approved)** — vertical store motion with Egyptian Arabic voice, 19s. Concept piece: [watch](https://drive.google.com/file/d/1P4uRR2XojCVkaNoDRKpOP40z2wWpliez/view?usp=drivesdk)
+- **Canva motion sample (approved)** — vertical motion graphics with Egyptian Arabic voice, calm movement, smooth transitions. Concept piece: [watch](https://drive.google.com/file/d/1pSVS93dSoy1aBTUJzC5KrAUBpbmYj3zq/view?usp=drivesdk)
 - **Motion explainers in Egyptian Arabic** — AC, solar, water, battery, fiber:
   [AC](https://drive.google.com/file/d/16x_yyTVkRHl34X_T7asIbqo8vmY7Zf7e/view?usp=drivesdk) ·
   [Solar](https://drive.google.com/file/d/1Vzu_pw_4A9xvPpR4py9tjmke5Q3ONpgn/view?usp=drivesdk) ·
