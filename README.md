@@ -28,6 +28,7 @@
 - **Vox explainer — limited premium service (approved)** — “How air conditioning really cools”, 57s Egyptian Arabic voice with moving Flow clips: installation, copper pipes, balconies, family enjoying the AC. Concept piece: [watch](https://drive.google.com/file/d/10pbUl3ca2kLs0n32xE09GjgP78-grf2Y/view?usp=drivesdk)
 - **UI motion sample (approved)** — 8s UI micro-interactions motion. Concept piece: [watch](https://drive.google.com/file/d/1qTE8bZyLvxuD4pbLZTtooLSClYeOLo1F/view?usp=drivesdk)
 - **Reels editing sample (approved)** — vertical Reels montage 1080×1920, 24s, delivery quality. Concept piece: [watch](https://drive.google.com/file/d/1lUQCZfJCdHHgVymT1nirLcBL3RGULdze/view?usp=drivesdk)
+- **Silver BMW cinematic ad (approved)** — unofficial Concept film for a silver BMW M4: 15 cinematic scenes, speed, drifts and smooth cornering, 2 minutes, no music. Concept piece: [watch](https://drive.google.com/file/d/126ubvdSYfcpaRZJv1G90PAPU4lgp_YXr/view?usp=drivesdk)
 - **منصة أحمد الإبداعية** — full portfolio, videos play in-site.
 - **Websites & stores** — Arabic RTL stores with a page per department; business systems with depth.
 
